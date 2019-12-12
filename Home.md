@@ -126,7 +126,7 @@ Another function exercised in this class is a function that reads parameters fro
        a.add(temp1);
 
        a.drawFunctions(1000, 600, new Range(-10,10), new Range(-5,15),600);`
-![](https://chavshb-my.sharepoint.com/:i:/g/personal/mc24258_vip365now_com/EbtvuXoM-kdBmAGYXnknUgEBtEOl1mmQPwSfaHdT2UaU0Q)
+![](https://im3.ezgif.com/tmp/ezgif-3-07c4900c5907.jpg)
 
 
 
