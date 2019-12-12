@@ -1,8 +1,5 @@
 ![](https://pbs.twimg.com/profile_images/1803503995/function_logo_400x400.gif)
 # Welcome to the Object Oriented Programming EX1 wiki
-**Netanel Shimoni**
-
-**Or laharty**
 
 
 
