@@ -1,7 +1,7 @@
-![](https://pbs.twimg.com/profile_images/1803503995/function_logo_400x400.gif)
+![](///home/netanel/Desktop/sss.jpeg)
 # Welcome to the Object Oriented Programming EX1 wiki
 
-file:///home/netanel/Desktop/sss.jpeg
+file:
 
 
 # Function List
